@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .mono-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+  }
+}

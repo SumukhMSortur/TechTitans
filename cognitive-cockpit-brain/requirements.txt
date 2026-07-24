@@ -1,0 +1,15 @@
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+ultralytics==8.3.0
+deepface==0.0.93
+tensorflow==2.17.0
+streamlit==1.38.0
+streamlit-webrtc==0.47.9
+pyttsx3==2.90
+numpy==1.26.4
+pandas==2.2.2
+plotly==5.24.0
+pydantic==2.9.0
+python-dotenv==1.0.1
+loguru==0.7.2
+pytest==8.3.2

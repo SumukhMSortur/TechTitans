@@ -1,0 +1,23 @@
+{
+  "driver_1": {
+    "name": "Pritam",
+    "theme": "CYBER_NEON",
+    "playlist": "Focus Synthwave FM",
+    "temp_pref": 22.0,
+    "driving_history_summary": "3 trips this week, avg trip 22 min, zero fatigue incidents logged"
+  },
+  "driver_2": {
+    "name": "Elena Rostova",
+    "theme": "LUXURY_WARM",
+    "playlist": "Acoustic Chill Hits",
+    "temp_pref": 21.5,
+    "driving_history_summary": "Daily commuter, smooth braking record 99/100"
+  },
+  "unknown_driver": {
+    "name": "Guest Driver",
+    "theme": "CYBER_NEON",
+    "playlist": "Stellantis Radio",
+    "temp_pref": 21.0,
+    "driving_history_summary": "Guest session active. Biometric profile not registered."
+  }
+}

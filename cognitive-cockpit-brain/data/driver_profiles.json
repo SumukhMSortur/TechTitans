@@ -1,0 +1,35 @@
+{
+  "driver_1": {
+    "name": "Alex Mercer",
+    "theme": "CYBER_NEON",
+    "playlist": "Synthwave Highway FM",
+    "temp_pref": 20.5,
+    "driving_history": [
+      "98% Attention score on 500km highway trip",
+      "0 Safety incidents logged in last 30 days",
+      "Preferred drive mode: Eco Sport"
+    ]
+  },
+  "driver_2": {
+    "name": "Elena Rostova",
+    "theme": "LUXURY_WARM",
+    "playlist": "Chill Acoustic Classics",
+    "temp_pref": 22.0,
+    "driving_history": [
+      "Smooth braking record: 99/100",
+      "Average daily commute: 42 mins",
+      "Preferred drive mode: Comfort Executive"
+    ]
+  },
+  "unknown_driver": {
+    "name": "Guest Driver",
+    "theme": "DEFAULT_COCKPIT",
+    "playlist": "Stellantis Smart FM",
+    "temp_pref": 21.0,
+    "driving_history": [
+      "New driver session initialized",
+      "No profile history recorded",
+      "Standard safety envelope active"
+    ]
+  }
+}
