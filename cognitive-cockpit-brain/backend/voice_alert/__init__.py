@@ -1,0 +1,1 @@
+"""Voice alert package."""

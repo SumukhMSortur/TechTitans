@@ -1,0 +1,1 @@
+"""Voice alerts module initialization."""

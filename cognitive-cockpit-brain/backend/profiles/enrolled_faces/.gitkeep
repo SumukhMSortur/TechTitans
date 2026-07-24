@@ -1,0 +1,2 @@
+# enrolled_faces — subfolder per driver (driver_1/, driver_2/, etc.)
+# Each subfolder contains 5 reference JPG photos captured via scripts/enroll_driver.py
